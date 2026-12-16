@@ -1,0 +1,2 @@
+time,ip,user,count,rule_name,severity
+2026-12-16 10:00:40,192.168.1.50,"admin, ahmed, ali, sara, usman",5,Password Spraying Detection,CRITICAL

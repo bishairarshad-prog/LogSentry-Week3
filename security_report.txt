@@ -1,0 +1,12 @@
+==================================================
+          LOGSENTRY SECURITY REPORT
+==================================================
+Total Login Records : 5
+Successful Logins   : 0
+Failed Logins       : 5
+Security Alerts     : 1
+--------------------------------------------------
+DETECTED SECURITY ALERTS
+--------------------------------------------------
+User: admin, ahmed, ali, sara, usman | IP: 192.168.1.50 | Attempts: 5 | Severity: CRITICAL
+==================================================

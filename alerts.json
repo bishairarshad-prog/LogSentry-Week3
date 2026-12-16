@@ -1,0 +1,10 @@
+[
+    {
+        "time": "2026-12-16 10:00:40",
+        "ip": "192.168.1.50",
+        "user": "admin, ahmed, ali, sara, usman",
+        "count": 5,
+        "rule_name": "Password Spraying Detection",
+        "severity": "CRITICAL"
+    }
+]
